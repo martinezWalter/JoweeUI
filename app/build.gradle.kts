@@ -60,3 +60,8 @@ dependencies {
 
     implementation(project(":jowee-ui-components"))
 }
+
+allprojects {
+    group = "com.github.martinezWalter.JoweeUI"
+    version = providers.gradleProperty("version").getOrElse("unspecified")
+}
