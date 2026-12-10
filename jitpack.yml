@@ -3,4 +3,4 @@ jdk:
   - openjdk17
 
 install:
-  - ./gradlew :jowee-ui-components:publishReleasePublicationToMavenLocal
+  - ./gradlew clean build publishToMavenLocal -x test
