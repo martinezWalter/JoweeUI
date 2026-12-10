@@ -1,3 +1,4 @@
+import org.gradle.api.publish.maven.MavenPublication
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.compose.compiler)
